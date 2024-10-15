@@ -58,15 +58,23 @@ Azure Resources for Production and UAT Environments:
    * Plan: Burstable, Standard_B1ms (1 vCore, 2 GiB memory, 640 max IOPS)
    * Estimated Cost: €25-30 per month per environment
    * Optimization: Consider Azure Reserved Instances (1-year or 3-year commitments) to potentially reduce costs.
-Azure App Service Plan for Linux:
+2. Azure App Service Plan for Linux:
+   * Plan: Basic Service Plan, B1 (1 vCore, 1.75 GiB memory)
+   * Estimated Cost: €13-15 per month per environment
+   * Optimization: Leverage Azure Dev/Test pricing for non-production environments to reduce costs.
+3. Azure Application Insights:
+   * Cost: Free for the first 5 GB of data ingested per month.
+   * Estimated Usage Cost: €0 (assuming usage stays within the free tier).
 
-Plan: Basic Service Plan, B1 (1 vCore, 1.75 GiB memory)
-Estimated Cost: €13-15 per month per environment
-Optimization: Leverage Azure Dev/Test pricing for non-production environments to reduce costs.
-Azure Application Insights:
+##### Cost Optimization Strategies: 
+1. Auto-scaling for Azure App Service: Implement auto-scaling in order to avoid over-provisioning resources during low demand periods to reduce costs.
+2. Cost Management Tools: Use Azure Cost Management features to handle alerts and budgets that monitor/control unexpected spending spikes.
+3. Optimizing Data Retention: Regularly review and optimize data retention periods for logs and metrics in Azure Monitor and Application Insights to minimize storage costs.
+4. API Optimization: Implement API request batching or adjust polling intervals to reduce the number of API calls, helping to stay within the free tier of Application Insights.
+Region-Based Pricing:
 
-Cost: Free for the first 5 GB of data ingested per month.
-Estimated Usage Cost: €0 (assuming usage stays within the free tier).
+Consider pricing differences between Azure regions and select a region with lower pricing, if it fits within the project’s latency and compliance requirements.
+
 
 #### System maintenance and support
 
