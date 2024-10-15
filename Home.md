@@ -1,9 +1,36 @@
-# Introduction
-### Product Description 
-### Team Members
+# Introduction & Project Description
+The IT Director has requested the IR development department of IE Bank Corp to enhance the bank account management to allow for newer features and to improve the systems resilience. This upgrade follows previous development efforts to now focus on ensuring compliance with the latest banking regulations. 
+
+Motivation for Upgrades: 
+- Insufficient test coverage, does not adequately test all of the HTTP methods. 
+- Deployment process lacks automation. 
+- No included/established code protection practices. 
+- Does not support multiple testing environments before deploying to production. 
+- Lacks handling of country information of customers. 
+
+Key Objectives for Implementation
+- Home Page Creation: needs to link to other pages within website.
+- Account Country Field: users can now submit their account country when creating an account. 
+- Branch Protection: implements protection protocols for the branches across all repositories to avoid direct pushes to the main branch. 
+- Enhanced Testing: tests now cover all HTTP methods in the backend, along with adjusting the existing unit tests to fit newer requirements. 
+- Automated Deployment: processes for multiple development and UAT environments before final deployment to production. 
+
+Technical Specification: 
+This software will be developed using Vue.js in the frontend, Flask for the backend, and PostgreSQL for the database. The deployment to multiple environments will use Azure before being deployed to production. 
+
 ### Assumptions, Constraints, Schedule
 #### Assumptions
-#### Constraints
-#### Schedule
+The successful deployment of this software relies on several key assumptions:
+1. Infrastructure Stability: The existing structure of IE Bank Corp should remain stable and accessible during our new development. Any pre-existing errors could mean delayed progress. 
+2. Resource Allocation: The IE Bank Corp possesses the necessary resources to maintain the Azure subscription and associated costs during the project. 
+3. Package Compatibility: All packages, dependencies, and libraries that are used within the project are compatible with one another and up to date. 
 
- 
+#### Constraints
+There are several constraints faced within this project: 
+1. Hardware Specifications: Both the development and UAT environments will use Azure PostgreSQL Flexible Server (Burstable, Standard_B1ms (1 vCore, 2 GiB memory, 640 max iops)) and the Azure App Service Plan for Linux (Basic Service Plan, B1 (1 vCore, 1.75 GiB memory)). 
+2. Technology Stack: Vue.js (JavaScript framework) is used to develop the frontend, Flask (Python framework) is used to develop the backend, SQLite is used for the test database, and PostgreSQL is used for the production database. 
+3. Version Control: Git is used as the version control system, GitHub is used as the code repository, and GitHub Actions is used for deploying the project to both the development and UAT environment. 
+4. Regulatory Compliance: The system must adhere to the banking industry regulations and security standards, such as GDPR data privacy laws for storage and handling of customer information. 
+5. Budget Constraints: Must be a budget-friendly project to avoid excessive costs for the IE Bank Corp. 
+6. Project Deadline: October 15, 2024
+
