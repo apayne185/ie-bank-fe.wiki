@@ -34,3 +34,16 @@ There are several constraints faced within this project:
 5. Budget Constraints: Must be a budget-friendly project to avoid excessive costs for the IE Bank Corp. 
 6. Project Deadline: October 15, 2024
 
+
+# General System Description
+## System Context 
+The IE Bank Management System allows for users to manage their bank accounts using a web interface with the Model-View-Controller (MVC) architecture. This is comprised of 3 main components:
+1. Frontend (IE Bank Website, Azure App Service): This user-facing component allows users to access and interact with the web application. 
+2. Backend (IE Bank API, Azure App Service): This is the controller, which handles all requests from the frontend. If a user performs an action that triggers and HTTP request, the backend will process it by calling the API and executing the appropriate operations on the database. 
+3. Database (IE Bank Database, Azure Database for PostgreSQL): This is the model of the system where account information and data structure is stored. The backend updates the database in order to perform the necessary data operations. 
+All three are interconnected: when an action is executed through the frontend, the controller updates the model to reflect the changes and subsequently updates the frontend to present the new changes. 
+
+## Infrastructure Architecture Design
+
+## Environment Designs
+The application will be 
