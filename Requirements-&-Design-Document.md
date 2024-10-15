@@ -70,22 +70,45 @@ Azure Resources for Production and UAT Environments:
 1. Auto-scaling for Azure App Service: Implement auto-scaling in order to avoid over-provisioning resources during low demand periods to reduce costs.
 2. Cost Management Tools: Use Azure Cost Management features to handle alerts and budgets that monitor/control unexpected spending spikes.
 3. Optimizing Data Retention: Regularly review and optimize data retention periods for logs and metrics in Azure Monitor and Application Insights to minimize storage costs.
-4. API Optimization: Implement API request batching or adjust polling intervals to reduce the number of API calls, helping to stay within the free tier of Application Insights.
-Region-Based Pricing:
+4. API Optimization: Implement API request batching and adjust polling intervals to reduce the frequency of API calls, helping to stay within the range of free tier of Application Insights.
+5. Region-Based Pricing: Consider pricing differences between Azure regions to select a cheaper region, if it fits in the project’s latency and compliance requirements.
 
-Consider pricing differences between Azure regions and select a region with lower pricing, if it fits within the project’s latency and compliance requirements.
-
+##### Estimated Total Cost: 
+Per Environment: 38-45 a month.
+For Both: 76-90 per month. 
 
 #### System maintenance and support
+Regular Software Updates: Schedule updates for security patches and performance improvements without leading to user downtime, ensuring the system stays secure and efficient throughout.
+
+Monitoring System: Implement monitoring tools (Azure Monitor, Application Insights, etc.) to track performance metrics, error logs, and system health for early detection and quick repair of issues.
+
+User Support: Provide support services through a dedicated help desk or ticketing system to resolve customer inquiries and technical issues efficiently.
+
+Documentation: Maintain comprehensive and regularly updated documentation for:
+    System architecture
+      * APIs
+      * User procedures
+Disaster Recovery Plan: Develop a disaster recovery response plan, outlining the steps to:
+   * Restore services during unexpected outages or failures.
+   * Maintain data integrity and minimize downtime.
+   * The plan includes backup processes and recovery points to protect important data.
 
 # Software modelling
-### Use Case and Sequential model
-### Entity relationship diagram
-### Data flow diagram
-### Design
-### Infrastructure Architecture design
-### GUI mockups
-### Environments design
-### Release strategy
+### Use Case and Sequential model  - picture
+### Entity relationship diagram  -picture
+### Data flow diagram -picyure
 # Software Quality Assurance (SQA)
 ### Test plan
+This approach involves four main layers of testing to ensure comprehensive coverage all of the system's functionality. 
+1. Unit Testing: Tests individual components in isolation, such as the Account model. 
+   * test_create_account - Verifies that a new account is created with all required fields initialized correctly. account_number should be generated for an account, the account balance starts at 0, and status is sent to 'Active'. 
+2. Functional Testing: Tests the operations of the API endpoints and the responses to ensure that core features of the account management system are functioning correctly. 
+   * GET /accounts: retrieval of all accounts works and returns a 200 status code. 
+   * POST /accounts: Verifies if account creation with valid data returns the correct account details and a 200 status code.
+   * GET /accounts/{id}: Tests the retrieval of a specific account by its ID.
+   * PUT /accounts/{id}: Validates that an account's name can be changed successfully.
+   * DELETE /accounts/{id}: Ensures an account is deleted and verifies it is removed from the list of accounts.
+   * Error Handling Tests: Tests for 404 errors on non existent-paths, 500 errors for operations on existent-accounts or when attempting to create accounts without all required fields. 
+3. Integration Testing: Tests for the interactions between the API and the database to ensure they function together seamlessly. 
+4. User Acceptance Testing (UAT): Users test the system in a production-like environment to test usability and user experience. Users perform all available tasks and issues will be documented so user expectations will be addressed before deployment. A comprehensive feedback loop validates that the application meets functional and usability requirements before release. 
+### Testing Activities
