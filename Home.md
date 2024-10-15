@@ -44,6 +44,7 @@ The IE Bank Management System allows for users to manage their bank accounts usi
 All three are interconnected: when an action is executed through the frontend, the controller updates the model to reflect the changes and subsequently updates the frontend to present the new changes. 
 
 ## Infrastructure Architecture Design
+![image](https://github.com/user-attachments/assets/8f602ac0-1404-4617-b5fc-324f44cf608b)
 
 ## Environment Designs
 The application will be deployed in two different environments: Development and UAT
