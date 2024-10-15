@@ -95,7 +95,9 @@ Disaster Recovery Plan: Develop a disaster recovery response plan, outlining the
 
 # Software modelling
 ### Use Case and Sequential model  - picture
-### Entity relationship diagram  -picture
+### Entity relationship diagram  
+![image](https://github.com/user-attachments/assets/f409b1dd-5aa6-4cc5-9d0e-fd476c871a1b)
+
 ### Data flow diagram -picyure
 # Software Quality Assurance (SQA)
 ### Test plan
