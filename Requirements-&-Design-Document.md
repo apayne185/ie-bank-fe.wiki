@@ -1,8 +1,3 @@
-# Introduction
-### General System Description
-### System Context
-### Assumptions
-### Constraints
 # Software Requirements
 ### Functional requirements
 ### Non-functional requirements
