@@ -46,4 +46,8 @@ All three are interconnected: when an action is executed through the frontend, t
 ## Infrastructure Architecture Design
 
 ## Environment Designs
-The application will be 
+The application will be deployed in two different environments: Development and UAT
+* The Development Environment is where the application is deployed to every time the code is pushed to a branch. The project is first built in this branch, followed by running tests to ensure the code functions as expected. 
+* The User Acceptance Testing (UAT) Environment is where the application is deployed to when a pull request is made to merge any new changes to the main branch. The project is also built and tests are executed to verify the functionality of the code. This environment is meant for end-user testing to ensure the application meets every requirement before production deployment. 
+
+Both environments have their own deployment of the frontend, backend, and database while ensuring complete isolation. The frontend and backend are deployed to Azure App Services, while the database is hosted on Azure Database for PostgreSQL. All of the resources are deployed with a Linux plan consisting of a VM running the operating system and the application. 
