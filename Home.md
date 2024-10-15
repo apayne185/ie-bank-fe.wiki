@@ -18,14 +18,14 @@ Key Objectives for Implementation
 Technical Specification: 
 This software will be developed using Vue.js in the frontend, Flask for the backend, and PostgreSQL for the database. The deployment to multiple environments will use Azure before being deployed to production. 
 
-### Assumptions, Constraints, Schedule
-#### Assumptions
+## Assumptions, Constraints, Schedule
+### Assumptions
 The successful deployment of this software relies on several key assumptions:
 1. Infrastructure Stability: The existing structure of IE Bank Corp should remain stable and accessible during our new development. Any pre-existing errors could mean delayed progress. 
 2. Resource Allocation: The IE Bank Corp possesses the necessary resources to maintain the Azure subscription and associated costs during the project. 
 3. Package Compatibility: All packages, dependencies, and libraries that are used within the project are compatible with one another and up to date. 
 
-#### Constraints
+### Constraints
 There are several constraints faced within this project: 
 1. Hardware Specifications: Both the development and UAT environments will use Azure PostgreSQL Flexible Server (Burstable, Standard_B1ms (1 vCore, 2 GiB memory, 640 max iops)) and the Azure App Service Plan for Linux (Basic Service Plan, B1 (1 vCore, 1.75 GiB memory)). 
 2. Technology Stack: Vue.js (JavaScript framework) is used to develop the frontend, Flask (Python framework) is used to develop the backend, SQLite is used for the test database, and PostgreSQL is used for the production database. 
