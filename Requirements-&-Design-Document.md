@@ -94,11 +94,15 @@ Disaster Recovery Plan: Develop a disaster recovery response plan, outlining the
    * The plan includes backup processes and recovery points to protect important data.
 
 # Software modelling
-### Use Case and Sequential model  - picture
+### Use Case and Sequential model
+![image](https://github.com/user-attachments/assets/3097df3b-b8ac-43f1-a11a-24e770205332)
+
 ### Entity relationship diagram  
 ![image](https://github.com/user-attachments/assets/f409b1dd-5aa6-4cc5-9d0e-fd476c871a1b)
 
-### Data flow diagram -picyure
+### Data flow diagram
+![image](https://github.com/user-attachments/assets/1fb7dcf8-43ac-4cdc-91b1-4d7123a44fad)
+
 # Software Quality Assurance (SQA)
 ### Test plan
 This approach involves four main layers of testing to ensure comprehensive coverage all of the system's functionality. 
